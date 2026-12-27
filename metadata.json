@@ -1,0 +1,6 @@
+{
+  "name": "Armory Vault — 3D 数字员工空间仓库",
+  "description": "面向 ai-agent-armory-vault 的 3D 空间数字员工仓库与能力打包超市，支持进入 3D 货架挑选数字员工能力、同步 GitHub 或本地仓库并一键打包导出团队配置。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
